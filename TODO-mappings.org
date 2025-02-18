@@ -10,7 +10,8 @@
 | Dataset                                                    |                                   1 | [x]    |       |
 | Image                                                      |                                   1 | [x]    |       |
 | Project                                                    |                                   1 | [x]    |       |
-| Channel                                                    |                                   1 | [open] | #25   |
+| Channel                                                    |                                   1 | [x]    | #25   |
+| Pixels                                                     |                                   1 | [x]    | #25   |
 | PixelsDimensionOrder                                       |                                   1 | [ ]    |       |
 | ExperimenterGroup                                          |                                   1 | [ ]    |       |
 | Microscope                                                 |                                   1 | [ ]    |       |
@@ -290,7 +291,6 @@
 | PixelType#uint16                                           |                                  -1 | [ ]    |       |
 | PixelType#uint32                                           |                                  -1 | [ ]    |       |
 | PixelType#uint8                                            |                                  -1 | [ ]    |       |
-| Pixels                                                     |                                  -1 | [ ]    |       |
 | PixelsDimensionOrder#XYCTZ                                 |                                  -1 | [ ]    |       |
 | PixelsDimensionOrder#XYCZT                                 |                                  -1 | [ ]    |       |
 | PixelsDimensionOrder#XYTCZ                                 |                                  -1 | [ ]    |       |
